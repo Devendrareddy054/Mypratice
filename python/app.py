@@ -4,6 +4,8 @@ class myfirstclass:
         self.b=b
     def add(self):
         print(f"Addition of {self.a} and {self.b} = {self.a+self.b}")
-    
+    def sub(self):
+        print(f"Subtraction of {self.a} and {self.b} = {self.a-self.b}")
 add=myfirstclass(10,20)
 add.add()
+add.sub()
